@@ -22,4 +22,4 @@ Note: If you change your security policy, it takes about 15 minutes for the upda
 5. For **Security policy**, select a new policy from **TLS 1.3 recommended**. </br> <img src="/resources/aws/apigateway/api-gateway-custom-domain-tls-version/step4.png"/>
 6. For **Endpoint access mode,** choose **Strict(recommended)**. </br> <img src="/resources/aws/apigateway/api-gateway-custom-domain-tls-version/step5.png"/>
 7. Choose **Save changes**. </br> <img src="/resources/aws/apigateway/api-gateway-custom-domain-tls-version/step6.png"/>
-7. Repeat steps 3 - 6 for every API Gateway custom domains flagged in the scan results, and in every Region where flagged APIs exist.
+7. Repeat steps 3-6 for every API Gateway custom domains flagged in the scan results, and in every Region where flagged APIs exist.
